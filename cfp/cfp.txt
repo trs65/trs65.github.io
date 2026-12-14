@@ -1,0 +1,101 @@
+Subject: Call for Participation: 65th TRS Meeting
+To: 
+
+Dear all,
+
+Please find below the CfP of the 65th TRS Meeting at Utsumi, Aichi, Japan.
+
+
+Best regards,
+
+Naoki Nishida
+Misaki Kojima
+
+================================================================================
+
+                      Call For Participation
+
+                        65th TRS Meeting
+
+                       March 22 - 24, 2027
+
+                     https://trs65.github.io
+
+* About TRS meeting
+
+The Term Rewriting Meeting, traditionally called TRS Meeting, is a
+biannual informal workshop that aims at promoting the research on
+rewriting and related areas. Participants are encouraged to present
+their recent activities, observations, and results at the meeting (in
+English), however, it is perfectly acceptable to explain a paper
+written by someone else.
+
+* Basic Information
+
+Dates: March 22 - 24, 2027
+Venue: Ichizu (いち豆)
+       48-1 Utsumi Shinden, Minamichita-cho, Chita-gun, Aichi 470-3321, Japan
+       〒470-3321 愛知県知多郡南知多町内海新田48-1
+       https://www.aichi-pu.ac.jp/eng/
+Registration Fee: TBA (see the webpage.)
+
+* Accommodation Fee
+
+  14,300 JPY (a shared room for 2 persons)
+  13,200 JPY (a shared room for 3 persons)
+  25,300 JPY (a sigle use)
+
+* Schedule (tentative)
+
+  Opening: 14:00, March 22 (Mon)
+  Closing: 12:00, March 24 (Wed)
+
+* Registration
+
+Please register via either of the following ways no later than
+
+  *** February 13th, 2027 (aoe) ***
+
+1. vi thte form: https://forms.office.com/r/raDAsRJ8G0
+
+2. send the registration form below to
+
+  nishida@i.nagoya-u.ac.jp  and  kojima@i.nagoya-u.ac.jp
+
+
+----------------------------------------------------------------------------
+              Registration Form of the 65th TRS Meeting
+
+Name:
+
+Affiliation:
+
+[Male / Female] (leave one)
+
+[Student / Non-student] (leave one)
+
+Title of talk (*):
+
+Duration of talk (*): 30 min / 45 min / 60 min
+
+Room Request: (leave one of the following)
+  * Prefer a single use only
+  * Prefer a single use, but don't mind a shared room (for 2 or 3 persons)
+  * Prefer a shared room, but don't mind a single use
+  * Prefer a shared room (for 2 or 3 persons)
+
+Lunch Request for March 23rd: Yes / No
+
+Take a free shuttle bus on 22nd: Yes / No
+
+Requests/comments (on foods, partial participation, etc.):
+
+
+----------------------------------------------------------------------------
+
+* Organizers
+
+Naoki Nishida (Nagoya U.)
+Misaki Kojima (Nagoya U.)
+
+================================================================================
